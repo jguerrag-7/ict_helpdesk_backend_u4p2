@@ -1,6 +1,6 @@
-# J&G Mesa de Ayuda TI · Backend · Práctica U4-P1
+# J&G Mesa de Ayuda TI · Backend · Práctica U4-P2
 
-Proyecto base de la práctica U4-P1.
+Proyecto base de la práctica U4-P2.
 
 ## Requisitos
 
@@ -10,8 +10,8 @@ Proyecto base de la práctica U4-P1.
 ## Instalación
 
 ```bash
-git clone <url-del-repositorio> ict_helpdesk_backend_u4p1
-cd ict_helpdesk_backend_u4p1
+git clone <url-del-repositorio> ict_helpdesk_backend_u4p2
+cd ict_helpdesk_backend_u4p2
 cp .env.example .env
 ```
 
