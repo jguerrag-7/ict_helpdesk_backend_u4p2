@@ -1,5 +1,5 @@
 {
-  "name": "Mesa de Ayuda TI · Backend U4-P1",
+  "name": "Mesa de Ayuda TI · Backend U4-P2",
   "image": "mcr.microsoft.com/devcontainers/python:3.13",
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {}
